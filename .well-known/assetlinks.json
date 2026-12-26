@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.toonixtv.bingo",
+        "sha256_cert_fingerprints": ["E6:41:D9:D8:59:27:15:AE:1A:8F:B7:9D:59:0E:62:7D:18:D1:89:D3:60:B3:57:34:C0:A4:50:AC:12:70:FF:01"]
+      }
+    }]
